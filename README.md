@@ -33,6 +33,7 @@ This project analyses 3,900 retail purchases to understand spending patterns, cu
 8. **Share the findings** in a report and a Gamma presentation.
 
 ## Dashboard
+<img width="745" height="440" alt="Screenshot 2026-12-30 114325" src="https://github.com/user-attachments/assets/96b468a8-b260-45b8-a7da-777597604691" />
 
 The interactive Power BI dashboard shows:
 
